@@ -3,9 +3,12 @@
 From ['Semi-supervised Classification with Graph Convolutional Networks'](https://arxiv.org/abs/1609.02907) paper
 > Kipf, T. N., & Welling, M. (2017). Semi-supervised classification with graph convolutional networks. In International Conference on Learning Representations (ICLR).
 
-### **$H^{l+1} = \sigma (\hat{D}^{-\frac{1}{2}}\hat{A}\hat{D}^{-\frac{1}{2}}H^{l}W^{l})$**
-or
-### **$H^{l+1} = \sigma (A^{*}W^{l}H^{l})$**
+$H^{l+1} = \sigma (\hat{D}^{-\frac{1}{2}}\hat{A}\hat{D}^{-\frac{1}{2}}H^{l}W^{l})$ <br/>
+
+or <br/>
+
+$H^{l+1} = \sigma (A^{*}W^{l}H^{l})$ <br/>
+
 **Where** <br/>
 |`Symbol`|`Description`|
 |---|---|
