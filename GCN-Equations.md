@@ -9,7 +9,7 @@ or <br/>
 
 $H^{l+1} = \sigma (A^{*}W^{l}H^{l})$ <br/>
 
-**Where** <br/>
+**Where:** <br/>
 |`Symbol`|`Description`|
 |---|---|
 |$H^{l+1}$|Feature representation at layer ${l+1}$|
